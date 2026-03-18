@@ -1,0 +1,44 @@
+# ── Core ML stack ─────────────────────────────────────────────────────────────
+# Pinned to versions confirmed working together on this project.
+# Upgrading any of these together requires re-testing the full pipeline.
+torch==2.10.0
+transformers==5.2.0
+peft==0.14.0
+trl==0.16.0
+accelerate==1.4.0
+unsloth==2026.3.4
+datasets==3.4.0
+
+# ── Quantization ──────────────────────────────────────────────────────────────
+bitsandbytes==0.45.3
+
+# ── GPU monitoring ────────────────────────────────────────────────────────────
+# nvidia-ml-py replaces the deprecated pynvml package.
+# Install this to eliminate the FutureWarning from torch.cuda.
+nvidia-ml-py>=12.535.77
+# pynvml kept as fallback in case nvidia-ml-py is unavailable
+pynvml>=11.5.0
+
+# ── Experiment tracking ───────────────────────────────────────────────────────
+mlflow==2.21.3
+
+# ── Data & utilities ──────────────────────────────────────────────────────────
+pandas>=2.2.1
+numpy>=1.26.4
+psutil>=5.9.8
+pyyaml>=6.0.1
+requests>=2.31.0
+sentencepiece>=0.2.0
+huggingface-hub>=0.29.0
+
+# ── Evaluation ────────────────────────────────────────────────────────────────
+scikit-learn>=1.4.2
+evaluate>=0.4.1
+bert-score>=0.3.13
+
+# ── UI (optional) ─────────────────────────────────────────────────────────────
+gradio>=4.19.2
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+pdfplumber>=0.10.3
+pytz>=2024.1

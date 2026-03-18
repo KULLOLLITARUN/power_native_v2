@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+checkpoints/
+mlruns/
+.env
+.ipynb_checkpoints
